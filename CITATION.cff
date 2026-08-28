@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "The State Space of Fractal Formation: Exponential Finite-Stage Homology with Zero Bonding Maps in an Order-4 Fractal-Square Dendrite"
+message: "If you use the theorem certificates or software, please cite this repository."
+type: software
+authors:
+  - family-names: "Youvan"
+    given-names: "Douglas C."
+version: 0.3.1
+date-released: 2026-08-27
+repository-code: "https://github.com/DougYouvan/fractal-state-space"
+license: MIT
+keywords:
+  - fractal squares
+  - homology
+  - fundamental group
+  - dendrites
+  - computer-assisted proof
+  - exact enumeration

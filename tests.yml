@@ -1,0 +1,19 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e . pytest
+      - run: pytest -q
+      - run: python run_theorem.py
+      - run: python run_order4_theorems.py
+      - run: python verify_certificate.py
+      - run: python verify_order4_certificate.py
+      # Critical integrity check: theorem regeneration must leave every
+      # committed allowlisted file byte-identical to MANIFEST.sha256.
+      - run: python verify_release.py

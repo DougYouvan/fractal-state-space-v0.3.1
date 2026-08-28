@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fractal-state-space"
+version = "0.3.1"
+description = "Exact topology of fractal squares: exponential finite-stage homology, zero bonding maps, and sharp finite-detection bounds."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Douglas C. Youvan"}]
+keywords = ["fractals", "fractal-squares", "homology", "fundamental-group", "dendrites", "computer-assisted-proof"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Mathematics"
+]
+
+[project.scripts]
+fractal-state-space = "fractal_state_space.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

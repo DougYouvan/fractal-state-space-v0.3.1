@@ -1,0 +1,527 @@
+{
+  "betti": [
+    {
+      "beta0": 1,
+      "beta1": 1,
+      "depth": 1,
+      "edges": 28,
+      "euler_characteristic": 0,
+      "expected_beta1": 1,
+      "faces": 9,
+      "hole_side_length_exact": "1/4",
+      "vertices": 19
+    },
+    {
+      "beta0": 1,
+      "beta1": 9,
+      "depth": 2,
+      "edges": 244,
+      "euler_characteristic": -8,
+      "expected_beta1": 9,
+      "faces": 81,
+      "hole_side_length_exact": "1/16",
+      "vertices": 155
+    },
+    {
+      "beta0": 1,
+      "beta1": 81,
+      "depth": 3,
+      "edges": 2188,
+      "euler_characteristic": -80,
+      "expected_beta1": 81,
+      "faces": 729,
+      "hole_side_length_exact": "1/64",
+      "vertices": 1379
+    },
+    {
+      "beta0": 1,
+      "beta1": 729,
+      "depth": 4,
+      "edges": 19684,
+      "euler_characteristic": -728,
+      "expected_beta1": 729,
+      "faces": 6561,
+      "hole_side_length_exact": "1/256",
+      "vertices": 12395
+    },
+    {
+      "beta0": 1,
+      "beta1": 6561,
+      "depth": 5,
+      "edges": 177148,
+      "euler_characteristic": -6560,
+      "expected_beta1": 6561,
+      "faces": 59049,
+      "hole_side_length_exact": "1/1024",
+      "vertices": 111539
+    },
+    {
+      "beta0": 1,
+      "beta1": 59049,
+      "depth": 6,
+      "edges": 1594324,
+      "euler_characteristic": -59048,
+      "expected_beta1": 59049,
+      "faces": 531441,
+      "hole_side_length_exact": "1/4096",
+      "vertices": 1003835
+    }
+  ],
+  "bonding_map": "zero for every n>=1; each hole generator bounds in its solid parent cell in K^(n)",
+  "dendrite_certificate": {
+    "bipartite_edges": 16,
+    "bipartite_vertices": 17,
+    "connected": true,
+    "dendrite": true,
+    "multiple_intersection_pairs": 0
+  },
+  "digits": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "finite_cover_intersections_depths_1_to_3": {
+    "1": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          1
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          1,
+          0
+        ],
+        "b": [
+          2,
+          0
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          2,
+          0
+        ],
+        "b": [
+          2,
+          1
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          1
+        ],
+        "b": [
+          0,
+          2
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          2,
+          1
+        ],
+        "b": [
+          3,
+          1
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          2
+        ],
+        "b": [
+          1,
+          2
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          2
+        ],
+        "b": [
+          0,
+          3
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      }
+    ],
+    "2": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          1
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          1,
+          0
+        ],
+        "b": [
+          2,
+          0
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          2,
+          0
+        ],
+        "b": [
+          2,
+          1
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          1
+        ],
+        "b": [
+          0,
+          2
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          2,
+          1
+        ],
+        "b": [
+          3,
+          1
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          2
+        ],
+        "b": [
+          1,
+          2
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          2
+        ],
+        "b": [
+          0,
+          3
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      }
+    ],
+    "3": [
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          1
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          1,
+          0
+        ],
+        "b": [
+          2,
+          0
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          2,
+          0
+        ],
+        "b": [
+          2,
+          1
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          1
+        ],
+        "b": [
+          0,
+          2
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          2,
+          1
+        ],
+        "b": [
+          3,
+          1
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          2
+        ],
+        "b": [
+          1,
+          2
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      },
+      {
+        "a": [
+          0,
+          2
+        ],
+        "b": [
+          0,
+          3
+        ],
+        "edges": 1,
+        "faces": 0,
+        "vertices": 2
+      }
+    ]
+  },
+  "formula_verified_through_depth": 6,
+  "mask": 5079,
+  "mask_rows_top_to_bottom": [
+    "#...",
+    "##..",
+    "#.##",
+    "###."
+  ],
+  "overlap_tree_edges": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ]
+  ],
+  "theorem": "K(4,D*) is a dendrite, H_1(K^(n);Z) is Z^(9^(n-1)), and every inclusion-induced H_1(K^(n+1))->H_1(K^(n)) is zero."
+}
